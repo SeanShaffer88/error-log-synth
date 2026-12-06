@@ -1,0 +1,8 @@
+panic: runtime error: index out of range [5] with length 3
+
+goroutine 6 [running]:
+main.aggregate(0xc0000a2000, 0x3, 0x3)
+	/home/dev/app/aggregate.go:31 +0x9e
+main.main()
+	/home/dev/app/main.go:14 +0x38
+exit status 2

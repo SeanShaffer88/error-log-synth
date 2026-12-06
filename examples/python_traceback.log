@@ -1,0 +1,10 @@
+2026-01-02 09:14:03 INFO starting worker
+Traceback (most recent call last):
+  File "/app/worker.py", line 8, in <module>
+    main()
+  File "/app/worker.py", line 21, in main
+    handle(job)
+  File "/app/handler.py", line 44, in handle
+    return config[job["kind"]]
+KeyError: 'nightly_sync'
+2026-01-02 09:14:04 INFO worker exited
