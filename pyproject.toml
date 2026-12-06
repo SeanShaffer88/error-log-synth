@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "error-log-synth"
+version = "0.1.0"
+description = "Collects raw crash dumps and stack traces, condensing them into structured, plain-English debugging guides ready for coding assistants to act on."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "ProTechSean" }]
+keywords = ["debugging", "stack-trace", "crash", "logs", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Software Development :: Debuggers",
+]
+
+[project.scripts]
+error-log-synth = "error_log_synth.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

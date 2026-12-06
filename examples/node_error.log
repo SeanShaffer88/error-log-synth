@@ -1,0 +1,6 @@
+/srv/app/server.js:40
+TypeError: Cannot read properties of undefined (reading 'id')
+    at getUser (/srv/app/users.js:15:9)
+    at handler (/srv/app/server.js:40:12)
+    at Layer.handle [as handle_request] (/srv/app/node_modules/express/lib/router/layer.js:95:5)
+    at next (/srv/app/node_modules/express/lib/router/route.js:144:13)
