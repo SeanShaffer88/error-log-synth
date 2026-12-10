@@ -1,6 +1,6 @@
 # error-log-synth
 
-Collects raw crash dumps and stack traces, condensing them into structured, plain-English debugging guides ready for coding assistants to act on.
+Reads supported text logs and stack traces, then groups similar failures into plain-English debugging notes. It does not analyze binary crash dumps.
 
 Feed it log files, a directory of logs, or stdin. It detects the stack-trace format (Python, JVM, Node.js, Go, Rust, .NET, or generic `ERROR` lines), extracts the exception and frames, groups duplicate crashes, and renders a self-contained debugging guide per unique signature — as Markdown for humans/coding assistants or JSON for pipelines.
 
