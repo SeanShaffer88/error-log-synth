@@ -2,6 +2,10 @@
 
 Reads supported text logs and stack traces, then groups similar failures into plain-English debugging notes. It does not analyze binary crash dumps.
 
+**On this page:** [Start here](#start-here) · [Guide](#help-and-reference)
+
+## Start here
+
 Feed it log files, a directory of logs, or stdin. It detects the stack-trace format (Python, JVM, Node.js, Go, Rust, .NET, or generic `ERROR` lines), extracts the exception and frames, groups duplicate crashes, and renders a self-contained debugging guide per unique signature — as Markdown for humans/coding assistants or JSON for pipelines.
 
 ## Install
@@ -15,6 +19,11 @@ Or run without installing:
 ```bash
 PYTHONPATH=src python -m error_log_synth <logs...>
 ```
+
+## Help and reference
+
+<details>
+<summary>Usage and troubleshooting</summary>
 
 ## Usage
 
@@ -61,12 +70,19 @@ Duplicate crash signatures are merged with an occurrence count, and each guide l
 
 See [`examples/`](examples/) for sample crash dumps in each format.
 
+## License
+
+MIT
+
+</details>
+
+<details>
+<summary>Build, tests and automation</summary>
+
 ## Development
 
 ```bash
 PYTHONPATH=src python -m unittest discover -s tests -v
 ```
 
-## License
-
-MIT
+</details>
